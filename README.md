@@ -1,0 +1,1 @@
+# practica-copilot-cli
